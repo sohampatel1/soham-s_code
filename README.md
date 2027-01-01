@@ -160,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2221-find-triangular-sum-of-an-array](https://github.com/sohampatel1/soham-s_code/tree/master/2221-find-triangular-sum-of-an-array) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/sohampatel1/soham-s_code/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/sohampatel1/soham-s_code/tree/master/3723-maximize-sum-of-squares-of-digits) |
+| [3783-mirror-distance-of-an-integer](https://github.com/sohampatel1/soham-s_code/tree/master/3783-mirror-distance-of-an-integer) |
 ## String
 |  |
 | ------- |
